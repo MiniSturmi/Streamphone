@@ -1,3 +1,6 @@
+1.2.3
+- Richtige WLAN-Adresse auch mit VPN (z. B. NordVPN): 192.168.x.x wird bevorzugt
+
 1.2.2
 - USB: Weiterleitung wird laufend geprüft und neu angelegt (z. B. für Xiaomi)
 - App wartet bei USB länger auf den PC
