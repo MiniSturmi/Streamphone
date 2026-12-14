@@ -1,3 +1,6 @@
+1.2.7
+- Neue Vorlage "Discord-Seite": Stumm, Taub, Streamer-Modus, Overlay, Discord lauter/leiser, Discord öffnen (mit Einrichtungs-Hilfe)
+
 1.2.6
 - Editor: Rechtsklick-Menü für Tasten (Bearbeiten, Testen, Farbe, Icon, Umbenennen, Verschieben, auf andere Seite, Duplizieren, Kopieren/Einfügen, Löschen)
 - Rechtsklick auf Seiten-Reiter (Umbenennen, Verschieben, Duplizieren, Löschen) und auf freie Fläche (Neue Taste, Einfügen)
