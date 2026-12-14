@@ -1,3 +1,7 @@
+1.2.6
+- Editor: Rechtsklick-Menü für Tasten (Bearbeiten, Testen, Farbe, Icon, Umbenennen, Verschieben, auf andere Seite, Duplizieren, Kopieren/Einfügen, Löschen)
+- Rechtsklick auf Seiten-Reiter (Umbenennen, Verschieben, Duplizieren, Löschen) und auf freie Fläche (Neue Taste, Einfügen)
+
 1.2.5
 - App-Update-Schleife behoben (App hatte die falsche Versionsnummer)
 - "Später" bei App-Update fragt für diese Version nicht erneut
