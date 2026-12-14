@@ -1,3 +1,6 @@
+1.2.4
+- Absturz unter Windows behoben: Mixer läuft jetzt in einem eigenen, abgesicherten Hilfsprozess
+
 1.2.3
 - Richtige WLAN-Adresse auch mit VPN (z. B. NordVPN): 192.168.x.x wird bevorzugt
 
