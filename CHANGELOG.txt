@@ -1,0 +1,5 @@
+1.2.1
+- Windows: USB-Werkzeug (adb) mitgeliefert
+- Firewall wird automatisch freigegeben
+- App findet den PC auch, wenn der Router die Suche blockiert
+- Automatische Updates für PC-Programm und App
