@@ -1,3 +1,7 @@
+1.2.5
+- App-Update-Schleife behoben (App hatte die falsche Versionsnummer)
+- "Später" bei App-Update fragt für diese Version nicht erneut
+
 1.2.4
 - Absturz unter Windows behoben: Mixer läuft jetzt in einem eigenen, abgesicherten Hilfsprozess
 
