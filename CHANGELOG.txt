@@ -1,3 +1,7 @@
+1.3.1
+- Bildschirm wird bei Inaktivität schwarz (Standard: nach 2 Minuten), ein Tipp weckt ihn auf, ohne eine Taste auszulösen
+- Wartezeit im Editor einstellbar: "Handy dunkel nach"
+
 1.3.0
 - iPhone und iPad: Streamphone läuft als Web-Adresse in Safari, ohne App (Adresse und QR-Code unter "Handy verbinden")
 - Koppeln im Browser per PIN
